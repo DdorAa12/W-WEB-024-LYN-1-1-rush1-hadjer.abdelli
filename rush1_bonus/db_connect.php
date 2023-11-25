@@ -27,3 +27,4 @@ $db_host = '127.0.0.1';
   echo 'Protocol version: '.$mysqli->protocol_version;
 
   $mysqli->close();
+  
