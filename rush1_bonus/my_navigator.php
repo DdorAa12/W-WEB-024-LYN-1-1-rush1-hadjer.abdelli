@@ -10,4 +10,4 @@ $md5_password = md5($password);
 $website = $_POST['website'];
 $field = $_POST['field'];
 $hobbies = $_POST['hobbies'];
-echo $login;
+echo $email;
