@@ -1,4 +1,4 @@
-<script>
+
     let myForm = document.getElementById('myform');
 
     myform.addEventListener('submit', function(e){
@@ -14,4 +14,4 @@
     });
     
     
-</script>
+
