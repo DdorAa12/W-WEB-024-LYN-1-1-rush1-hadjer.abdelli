@@ -1,0 +1,27 @@
+#myform{
+font-size:12px;
+
+}
+#civilite-select  hover{
+background-color:orange;
+}
+
+   
+
+#id{
+   border-radius:5px ;
+   box-shadow: 10px 5px 5px black;/* ombre vertical*/
+}
+
+.sexe  .website{
+
+border-style:dotted ; 
+border-width:2px;
+border-color:bleu;
+}
+.sexe ,.nom, .email , .password .website {
+ display:block;
+line-height:150px;
+
+   
+}
