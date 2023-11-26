@@ -1,0 +1,63 @@
+
+
+
+/* c'est pour donner une taille de police*/
+.formulaire {
+font-size:12px;
+margin-left: 30%;
+margin-right: 30%;
+background-color: rgb(152, 196, 192);
+padding: 15px;
+border-radius: 15PX;
+
+
+}
+
+div { 
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  
+}
+.btn {
+  display: block;
+  text-align: center;
+}
+
+/* c'est pour faire des bordures pointillés de couleur bleue*/
+div .sexe,  .email, .website { 
+border: 2px dotted ; 
+border-color:blue;
+}
+
+/* pour aligner les labels et leurs donner une longeur*/
+.sexe ,.nom, .email , .website, .tel,.civilite,.date {
+display:block;
+line-height:15  px;
+text-align: start;
+
+   
+}
+
+/* c'est juste le background du  bouton*/
+#submit {
+background-color:rgb(208, 215, 218);
+
+
+}
+/* quand on clique sa change de couleur pour signifie que c'est cliquable*/
+input:focus{
+  background-color:rgb(170, 209, 170);
+
+} 
+input:hover{
+  background-color:#fcefff /* quand le curseur passe sur un champ ou un bouton l'animation s'active*/
+  ;
+  ;
+}
+/*   c'est pour  le button envoyer */
+#submit:hover{
+   border-radius:5px ;
+   box-shadow: 10px 5px 5px black;/* ombre vertical*/
+}
+
