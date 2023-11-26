@@ -1,17 +1,19 @@
 <?php
-session_start();
-include("db_connect.php");
-$sexe = $_POST['sexe'];
-$civilite = $_POST['civilite'];
-$email = $_POST['email'];
-$tel = $_POST['tel'];
-$password = $_POST['password'];
-$md5_password = md5($password);
-$website = $_POST['website'];
-$field = $_POST['field'];
-$hobbies = $_POST['hobbies'];
-<<<<<<< HEAD
-echo $login;
-=======
-echo $email;
->>>>>>> cec6cc43ad7250a34f34a5cc8a55d5dec5045aec
+$email = $_POST["email"];
+$password = $_POST["pass"];
+$sexe = $_POST["sexe"];
+$civilite = $_POST["civilite"];
+$nom = $_POST["nom"];
+$tel = $_POST["tel"];
+$date = $_POST["datedenaissance"];
+$hobbies= $_POST["hobbies"];
+
+
+echo $email . PHP_EOL;
+echo $password . PHP_EOL;
+echo $sexe . PHP_EOL; 
+echo $civilite . PHP_EOL;
+echo $nom . PHP_EOL;
+echo $tel . PHP_EOL;
+echo $date . PHP_EOL;
+echo $hobbies;

@@ -19,7 +19,7 @@
     <form method="POST" action="my_navigator.php" id="myform">
         <h1>Formulaire :</h1>
 
-    <div class="sexe">
+    <div class="sexe" name="sexe">
     <p>Sexe :</p>
     <input type="radio" id="homme" name="sexe" value="Homme">
     <label for="homme">Homme</label><br>
@@ -43,19 +43,19 @@
 
     <div class="nom">
         <label for="nom">Nom :</label>
-        <input type="text" id="nom" >
+        <input type="text" id="nom" name="nom" >
         <span id="errornom"></span>
     </div>
 
     <div class="email">
         <label for="email">Email : </label>
-        <input type="email" id="email" >
+        <input type="email" id="email" name="email">
         <span id="erroremail"></span>
     </div>
 
-    <div class="password">
+    <div class="password" name="pass">
         <label for="password">Mot de passe : </label>
-        <input type="password" id="password">
+        <input type="password" id="password" name="pass">
 
     </div>
 
@@ -66,9 +66,9 @@
 
     </div>
 
-    <div class="tel">
+    <div class="tel" name="tel">
         <label for="tel">Telephone : </label>
-        <input type="tel" id="tel" pattern="[0-9]{3}[0-9]{3}[0-9]{4}">
+        <input type="tel" name="tel" id="tel" pattern="[0-9]{3}[0-9]{3}[0-9]{4}">
         <span id="errortel"></span>
     </div>
 
@@ -87,15 +87,15 @@
 
     <div class="hobbies">
         <p>hobbies : </p>
-        <input type="checkbox" id="jeux-video" name="Jeux video" value="Jeux video">
+        <input type="checkbox" id="jeux-video" name="hobbies" value="Jeux video">
         <label for="jeux-video">Jeux video</label>
-        <input type="checkbox" id="Cinema" name="Cinema" value="Cinema">
+        <input type="checkbox" id="Cinema" name="hobbies" value="Cinema">
         <label for="Cinema">Cinema</label>
-        <input type="checkbox" id="Lecture" name="Lecture" value="Lecture">
+        <input type="checkbox" id="Lecture" name="hobbies" value="Lecture">
         <label for="Lecture">Lecture</label>
-        <input type="checkbox" id="Sport" name="Sport"  value="Sport">
+        <input type="checkbox" id="Sport" name="hobbies"  value="Sport">
         <label for="Sport">Sport</label>
-        <input type="checkbox" id="Informatique" name="Informatique" value="Informatique">
+        <input type="checkbox" id="Informatique" name="hobbies" value="Informatique">
         <label for="Informatique">Informatique</label>
      </div>
 

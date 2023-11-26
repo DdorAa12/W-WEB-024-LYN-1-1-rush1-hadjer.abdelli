@@ -1,10 +1,5 @@
-<<<<<<< HEAD
-<?php 
-$db_host = '127.0.0.1'; 
-=======
 <?php
   $db_host = '127.0.0.1';
->>>>>>> cec6cc43ad7250a34f34a5cc8a55d5dec5045aec
   $db_user = 'root';
   $db_password = 'root';
   $db_db = 'information_schema';
@@ -15,15 +10,9 @@ $db_host = '127.0.0.1';
     $db_user,
     $db_password,
     $db_db,
-<<<<<<< HEAD
-  $db_port
-  );
-  
-=======
 	$db_port
   );
 	
->>>>>>> cec6cc43ad7250a34f34a5cc8a55d5dec5045aec
   if ($mysqli->connect_error) {
     echo 'Errno: '.$mysqli->connect_errno;
     echo '<br>';
@@ -38,8 +27,4 @@ $db_host = '127.0.0.1';
   echo 'Protocol version: '.$mysqli->protocol_version;
 
   $mysqli->close();
-<<<<<<< HEAD
-  
-=======
 ?>
->>>>>>> cec6cc43ad7250a34f34a5cc8a55d5dec5045aec
