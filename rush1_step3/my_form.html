@@ -1,15 +1,23 @@
 <!DOCTYPE html>
+<html lang="fr">
 
 <head>
-
-    <script src="../rush1_step3/my_script.js" defer></script>
+    
+    <meta charset="UTF-8">
+    <title>formulaire</title>
+    <script src="my_script.js" defer></script>
+    <link rel="stylesheet" href="my_style.css">
 </head>
 
 <body>
 
+
+
 <section class="forms"> 
+
 <div class="formulaire">
-    <form method="post" action="" id="myform">
+    <form method="post" action="my_navigator.php" id="myform">
+        <h1>Formulaire :</h1>
 
     <div class="sexe">
     <p>Sexe :</p>
@@ -20,52 +28,52 @@
     <input type="radio" id="autres" name="sexe" value="Autres">
     <label for="autres">Autres</label>
     </div>
+    <span id="errorsexe"></span>
 
     <div class="civilite">
         <label for="civilite-select">Civilité :</label>
 
     <select name="civilite" id="civilite-select">
     <option value="">Selectionner votre civilité</option>
-    <option value="M.">M.</option>  
-    <option value="Mme">Mme</option>
+    <option value="M." id="cm">M.</option>  
+    <option value="Mme" id="cmme">Mme</option>
     </select>
+    <span id="errorcivil"></span>
     </div>
 
     <div class="nom">
         <label for="nom">Nom :</label>
         <input type="text" id="nom" >
+        <span id="errornom"></span>
     </div>
 
     <div class="email">
-        <label for="email">Email</label>
+        <label for="email">Email : </label>
         <input type="email" id="email" >
+        <span id="erroremail"></span>
     </div>
-    <div class="password">
-        <label for="pass">Mot de passe: </label>
-        <input type="password" id="pass" name="password" minlength="4" required >
-        <label for="confirmpass">Confirmer votre mot de passe: </label>
-        <input type="password" id="confirmpass" name="confirmpass" minlength="4" required >
-
-      </div>
 
     <div class="tel">
-        <label for="tel">Telephone</label>
+        <label for="tel">Telephone : </label>
         <input type="tel" id="tel" pattern="[0-9]{3}[0-9]{3}[0-9]{4}">
+        <span id="errortel"></span>
     </div>
 
     <div class="website">
-        <label for="website">Website</label>
+        <label for="website">Website : </label>
         <input type="url" id="website" >
+        <span id="errorwebsite"></span>
     </div>
 
-    <div class="field">
-        <label>Date</label>
-        <input type="date" id="date" name="datedenaissance" placeholder="dd-mm-yyyy" >
+    <div class="date">
+        <label for="date">Date : </label>
+        <input type="date" id="date" name="datedenaissance"  >
+        <span id="errordate"></span>
       </div>
 
 
     <div class="hobbies">
-        <p>hobbies :</p>
+        <p>hobbies : </p>
         <input type="checkbox" id="jeux-video" name="Jeux video" value="Jeux video">
         <label for="jeux-video">Jeux video</label>
         <input type="checkbox" id="Cinema" name="Cinema" value="Cinema">
@@ -80,8 +88,9 @@
 
     <input type="hidden" value="my first website">
     <span id="error"></span>
-
+    <div class="btn">
     <input type="submit" value="valider" id="submit">
+    </div>
 
 </form>  
 </div>
